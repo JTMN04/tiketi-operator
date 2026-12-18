@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="styles.css"><title> Fleet · Tiketi</title><body data-page="fleet"><main>
+<div class="head"><div><h1>Fleet Management</h1><p class="sub">Manage inventory, check status, and configure layouts.</p></div><button class="btn">+ Add New Bus</button></div>
+<div class="tools"><input data-search placeholder="Search by plate or name…"><select data-status><option value="">All buses</option><option>Active</option><option>Maintenance</option><option>Out of Service</option><option>Incoming</option></select></div>
+<div class="grid g2"><div class="card"><table><thead><tr><th>Bus</th><th>Capacity</th><th>Last Service</th><th>Status</th><th></th></tr></thead><tbody>
+<tr><td>Scorpion Coach 01<small>KBA 123H</small></td><td>60 Seats</td><td>12 Oct 2023</td><td><span class="tag ok">Active</span></td><td><button class="btn ghost">Details</button></td></tr>
+<tr><td>Scorpion Coach 02<small>KDD 533A</small></td><td>50 Seats</td><td>11 Jan 2024</td><td><span class="tag warn">Maintenance</span></td><td><button class="btn ghost">Details</button></td></tr>
+<tr><td>Scorpion Coach 03<small>KCA 023E</small></td><td>45 Seats</td><td>23 Dec 2010</td><td><span class="tag bad">Out of Service</span></td><td><button class="btn ghost">Details</button></td></tr>
+<tr><td>Scorpion Coach 04<small>KHS 993J</small></td><td>50 Seats</td><td>–</td><td><span class="tag">Incoming</span></td><td><button class="btn ghost">Details</button></td></tr></tbody></table></div>
+<div class="card"><h3>Bus Details: KBA 123H</h3><div class="list"><div><span>Efficiency</span><b>98%</b></div><div><span>Total Trips</span><b>1,248</b></div><div><span>Mileage</span><b>424 km</b></div></div>
+<h3 style="margin-top:16px">Assigned Trip</h3><div class="alert" style="background:#eef2ff;border-color:#c7d2fe"><b>Lusaka – Livingstone</b> <span class="tag ok">In Transit</span><br>Today 08:00 AM · 42/48 seats</div><button class="btn ghost">Maintenance Log</button> <button class="btn">Assign Trip</button></div></div></main><script src="app.js"></script></html>
